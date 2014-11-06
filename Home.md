@@ -49,6 +49,7 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
     * Scala IDE for Eclipse 3.0.3
   * <http://alchim31.free.fr/m2e-scala/update-site/>
     * Maven integration for Scala IDE 0.4.3
+* If you also wish to contributed to the runtime, add the following plug-ins:
   * <http://download.eclipse.org/incquery/updates/release/>
     * EMF-IncQuery 0.8
   * <http://ghillairet.github.io/p2/>
