@@ -8,9 +8,10 @@ Please stick to these version as much as possible.
 
 ### Build
 
+Clone the `incqueryd` repository and issue the following command:
+
 ```bash
-git clone https://github.com/FTSRG/incqueryd.git
-incqueryd/scripts/build.sh --resolveDependencies
+scripts/build.sh --resolveDependencies
 ```
 
 #### Modules
