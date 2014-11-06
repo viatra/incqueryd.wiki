@@ -8,15 +8,16 @@ Please stick to these version as much as possible.
 
 ### Build
 
-    git clone https://github.com/FTSRG/rdf-graph-driver.git
-    rdf-graph-driver/scripts/build.sh
-    
-    git clone https://github.com/FTSRG/4store-graph-driver.git
-    4store-graph-driver/scripts/build.sh
-    
-    git clone https://github.com/FTSRG/incqueryd.git
-    incqueryd/scripts/build.sh
-    
+```bash
+git clone https://github.com/FTSRG/rdf-graph-driver.git
+rdf-graph-driver/scripts/build.sh
+
+git clone https://github.com/FTSRG/4store-graph-driver.git
+4store-graph-driver/scripts/build.sh
+
+git clone https://github.com/FTSRG/incqueryd.git
+incqueryd/scripts/build.sh
+```
 
 #### Modules
 
@@ -52,16 +53,23 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
 #### Run from source
 
 * Install [Eclipse Kepler for Java and DSL Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/keplersr2)
+* Increase the heap memory of Eclipse, e.g. add the following arguments to the launcher: `-showlocation -vmargs -Xms2G -Xmx4G -XX:MaxPermSize=256M`
 * Install the following plug-ins:
   * <http://download.eclipse.org/technology/m2e/releases>
-    * m2e - Maven integration for Eclipse 1.5+ (1.4 will _not_ work as its Tycho configurator plug-in was removed from the Marketplace)
+    * m2e - Maven integration for Eclipse 1.5+ (1.4 will _not_ work as its Tycho Configurator plug-in was removed from the Marketplace)
+    * Press `Ctrl`+`3`, navigate to the **m2e Marketplace** and install the **Tycho Configurator**.
   * <http://download.scala-ide.org/sdk/helium/e38/scala210/stable/site>
     * Scala IDE for Eclipse 3.0.3
   * <http://alchim31.free.fr/m2e-scala/update-site/>
     * Maven integration for Scala IDE 0.4.3
-* If you also wish to contribute to the runtime, add the following plug-ins:
+* If you wish to contribute to the **runtime**, add the following plug-ins:
   * <http://download.eclipse.org/incquery/updates/release/>
     * EMF-IncQuery 0.8
+* If you wish to use the allocation project:
+  * ​<http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/>
+    * Xcore 1.2.0 (update to 1.2.0, updating to 1.2.1 did not work for me)
+  * <http://ghillairet.github.io/p2/>
+    * Sesame
 * Import existing projects from the `incqueryd` repository (search for nested projects)
 * Activate the `IncQuery-D` target platform
 * Run a new Eclipse application with VM arguments `-Xmx1024m -XX:MaxPermSize=512m` or use the `IncQuery-D Tooling.launch` in the `hu.bme.mit.incqueryd.tooling.feature` project.
