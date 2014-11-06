@@ -9,14 +9,8 @@ Please stick to these version as much as possible.
 ### Build
 
 ```bash
-git clone https://github.com/FTSRG/rdf-graph-driver.git
-rdf-graph-driver/scripts/build.sh
-
-git clone https://github.com/FTSRG/4store-graph-driver.git
-4store-graph-driver/scripts/build.sh
-
 git clone https://github.com/FTSRG/incqueryd.git
-incqueryd/scripts/build.sh
+incqueryd/scripts/build.sh --resolveDependencies
 ```
 
 #### Modules
