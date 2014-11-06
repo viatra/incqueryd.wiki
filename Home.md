@@ -6,8 +6,10 @@ Please stick to these version as much as possible.
 * Oracle JDK 7
 * Eclipse Kepler (4.3)
 
-[[Build]]
-[[Tooling]]
+### Guides
+
+* [[Build]]
+* [[Tooling]]
 
 ### Glossary
 
