@@ -1,12 +1,22 @@
-### Build
-
-#### Prerequisites
+### Prerequisites
 
 Please stick to these version as much as possible.
 
 * Ubuntu-based 64-bit Linux (e.g. Ubuntu 14.04, Linux Mint 17)
 * Oracle JDK 7
 * Eclipse Kepler (4.3)
+
+### Build
+
+    git clone https://github.com/FTSRG/rdf-graph-driver.git
+    rdf-graph-driver/scripts/build.sh
+    
+    git clone https://github.com/FTSRG/4store-graph-driver.git
+    4store-graph-driver/scripts/build.sh
+    
+    git clone https://github.com/FTSRG/incqueryd.git
+    incqueryd/scripts/build.sh
+    
 
 #### Modules
 
@@ -16,7 +26,7 @@ The build is done by Maven. The architecture is built up from different projects
 * `allocation`, the project for allocating IQD in a cluster.
 * `stats`, the project for calculating the statistics required for the allocation optimizer.
 * `runtime`, the server-side runtime. This is a pure Maven Java project. The current runtime also uses the `4store-graph-client` project.
-* `tooling`, the Eclipse-based tooling. This is a Maven Tycho project, consisting of Eclipse plug-ins, a target platform and a product file to generate an Eclipse instance with the tooling features.
+* `tooling`, the Eclipse-based tooling. This is a Maven Tycho project, consisting of Eclipse plug-ins and a target platform. The build artifact is an Eclipse update site with the tooling features.
 
 Note: if the build process cannot resolve the `emfjson` dependency, build it from source. Homepage: <https://github.com/ghillairet/emfjson>. Clone URI: <https://github.com/ghillairet/emfjson.git>
 
@@ -37,7 +47,7 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
     * load the model **from** the database (based on the connection string).
     * starts the query based on the architecture file.
 
-### IncQuery-D Tooling
+### Tooling
 
 #### Run from source
 
@@ -49,34 +59,20 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
     * Scala IDE for Eclipse 3.0.3
   * <http://alchim31.free.fr/m2e-scala/update-site/>
     * Maven integration for Scala IDE 0.4.3
-* If you also wish to contributed to the runtime, add the following plug-ins:
+* If you also wish to contribute to the runtime, add the following plug-ins:
   * <http://download.eclipse.org/incquery/updates/release/>
     * EMF-IncQuery 0.8
-  * <http://ghillairet.github.io/p2/>
-    * Sesame
-  * <http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/>
-    * Guava: Google Core Libraries for Java
 * Import existing projects from the `incqueryd` repository (search for nested projects)
 * Activate the `IncQuery-D` target platform
 * Run a new Eclipse application with VM arguments `-Xmx1024m -XX:MaxPermSize=512m` or use the `IncQuery-D Tooling.launch` in the `hu.bme.mit.incqueryd.tooling.feature` project.
-
-#### Build update site
-
-Run the following command:
-
-```bash
-hu.bme.mit.incqueryd.tooling/scripts/build.sh
-```
-
-The update site will be in `hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.tooling.update/target/repository`.
 
 #### Install from the update site
 
 * Install [Eclipse Kepler Standard](http://eclipse.org/downloads/packages/eclipse-standard-432/keplersr2)
 * Install EMF Core Runtime 2.10 from [this update site](http://download.eclipse.org/modeling/emf/emf/updates/releases) (FIXME why must be this done manually?)
-* Install IncQuery-D Tooling from https://build.inf.mit.bme.hu/jenkins/job/IncQuery-D/lastSuccessfulBuild/artifact/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.tooling.update/target/repository/
+* Install IncQuery-D Tooling from [this update site](https://build.inf.mit.bme.hu/jenkins/job/IncQuery-D/lastSuccessfulBuild/artifact/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.tooling.update/target/repository)
 
-### Using the tooling IDE
+#### Using the tooling IDE
 
 1. Create a `QueryName.rdfiq` file for defining a query.
 1. Create a `QueryName.arch` file in the `arch` directory. Choose **Configuration** as the **Model Object**. 
