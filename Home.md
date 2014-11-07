@@ -10,6 +10,7 @@ Please stick to these version as much as possible.
 
 * [[Build]]
 * [[Tooling]]
+* [Setting up a cluster](Cluster)
 
 ### Glossary
 
