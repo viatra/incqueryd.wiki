@@ -31,4 +31,9 @@
         1. Create a `QueryName.arch` file in the `arch` directory. Choose **Configuration** as the **Model Object**. 
         1. Right click in the **Sample Reflective Ecore Model Editor** and click **Load Resource...**, **Browse Workspace...** and pick the `QueryName.recipe` file.
     * Run the query in a single JVM. This is recommended for debugging.
-1. For installing, deploying and starting, you should click the **arch** file in the **Package Explorer** and **not** in the arch editor.
+1. Right click the architecture file and run the query with following commands (see the [Lifecycle] phases):
+    * Deploy
+    * Start
+    * Stop
+
+Note: for installing, deploying and starting, you should always click the **arch** file in the **Package Explorer** and **not** in the arch editor.
