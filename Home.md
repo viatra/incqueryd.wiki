@@ -13,3 +13,7 @@ Please stick to these version as much as possible.
 * [Setting up a cluster](Cluster)
 * [Lifecycle phases](Lifecycle)
 * [[Troubleshooting]]
+
+### Demos
+
+Feature demo 20141010: http://celeborn.inf.mit.bme.hu/~istvan/demo/20141010/penteki_demo_iqd_small.mp4
