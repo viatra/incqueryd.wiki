@@ -37,9 +37,3 @@ On each node in the cluster:
     [trainbenchmark_cluster]
     port = 7890
     ```
-
-On the client:
-
-1. Use the `scripts/initialize.sh` to download the required Akka dependencies and build the runtime JAR files.
-
-1. Run the IncQuery-D [[Tooling]], choose your architecture file and click the **IncQuery-D: Install (full)** menu.
