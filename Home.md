@@ -12,7 +12,6 @@ Please stick to these version as much as possible.
 * [Install IncQuery-D](Install)
 * [Define and evaluate queries](Usage)
 * [Lifecycle phases](Lifecycle)
-* [[Troubleshooting]]
 * [[Contribute]]
 
 ### Demos
