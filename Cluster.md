@@ -17,6 +17,20 @@ On each node in the cluster:
     1.1.1.4 iqd3
     ```
 
+1. Put the client's **passphraseless** SSH key on each node. If you need to generate one, use the 
+
+    ```bash
+    ssh-keygen -t rsa
+    ```
+
+    Copy the key with the following command.
+
+    ```bash
+    ssh-copy-id iqd0
+    ssh-copy-id iqd1
+    ...
+    ```
+
 1. Install Oracle Java 7:
 
     ```bash
