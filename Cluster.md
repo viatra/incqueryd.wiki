@@ -1,6 +1,15 @@
 It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.com/14.04/).
 
-On each server node:
+On each node in the cluster:
+
+1. Add the IP addresses of the machines to the `/etc/hosts` with a unique hostname for each machine.
+
+```
+1.1.1.1 vm0
+1.1.1.2 vm1
+1.1.1.3 vm2
+1.1.1.4 vm3
+```
 
 1. Install Oracle Java 7:
 
@@ -18,7 +27,7 @@ On each server node:
 
 1. Install 4store with the `scripts/4s-install.sh` script.
 
-1. Initialize `/etc/4store.conf` file with the `scripts/4s-init-single-node.sh` script:
+1. Initialize `/etc/4store.conf` file with the `scripts/4s-init-single-node.sh` script and edit the config file according to the configuration of your cluster. Set the nodes to a semicolon-separated list (avoid spaces) to the hostnames of the nodes.
 
     ```
     [4s-boss]
