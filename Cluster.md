@@ -17,13 +17,13 @@ On each node in the cluster:
     1.1.1.4 iqd3
     ```
 
-1. Put the client's **passphraseless** SSH key on each node. If you need to generate one, use the 
+1. Put the client's **passphraseless** SSH key on each node. If you need to generate one, run: 
 
     ```bash
     ssh-keygen -t rsa
     ```
 
-    Copy the key with the following command.
+    Copy the key with the following commands:
 
     ```bash
     ssh-copy-id 1.1.1.1
