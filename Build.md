@@ -4,6 +4,8 @@ Clone the `incqueryd` repository and issue the following command:
 scripts/build.sh --resolveDependencies
 ```
 
+This also builds the tooling, use `--noTooling` to skip it.
+
 #### Modules
 
 The build is done by Maven. The architecture is built up from different projects in various repositories. Each one has a `scripts/build.sh` script to initiate its build process.
