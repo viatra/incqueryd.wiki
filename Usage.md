@@ -1,4 +1,5 @@
 1. Run the Eclipse-based tooling IDE.
+1. Create an Inventory Model file that describes your cluster.
 1. Create a `QueryName.rdfiq` file for defining a query.
 1. Define the query. Upon saving the query, a recipe file is generated in the `recipes` directory.
 1. To execute the query, you need an architecture file which defines the allocation plan for the query. You may define the architecture file in different ways:
