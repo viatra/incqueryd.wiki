@@ -2,6 +2,12 @@ It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.c
 
 On each node in the cluster:
 
+1. Install SSH serve:
+
+   ```bash
+   sudo apt-get install -y ssh
+   ```
+
 1. Add the IP addresses of the machines to the `/etc/hosts` with a unique hostname for each machine.
 
     ```
