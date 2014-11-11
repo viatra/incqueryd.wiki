@@ -23,11 +23,14 @@ On each node in the cluster:
     sudo apt-get install -y git
     ```
 
-1. Clone the <https://github.com/FTSRG/4store-graph-driver/> repository.
+1. Install 4store.
 
-1. Install 4store with the `scripts/4s-install.sh` script.
+    ```bash
+    git clone https://github.com/FTSRG/4store-graph-driver
+    4store-graph-driver/scripts/4s-install.sh
+    ```
 
-1. Initialize `/etc/4store.conf` file with the `scripts/4s-init-single-node.sh` script and edit the config file according to the configuration of your cluster. Set the nodes to a semicolon-separated list (avoid spaces) to the hostnames of the nodes.
+1. Run `scripts/4s-init-single-node.sh` script. This will create the `/etc/4store.conf` file. Edit it according to the configuration of your cluster. Set the nodes to a semicolon-separated list (avoid spaces) to the hostnames of the nodes.
 
     ```
     [4s-boss]
