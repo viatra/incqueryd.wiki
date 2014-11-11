@@ -5,10 +5,10 @@ On each node in the cluster:
 1. Add the IP addresses of the machines to the `/etc/hosts` with a unique hostname for each machine.
 
     ```
-    1.1.1.1 vm0
-    1.1.1.2 vm1
-    1.1.1.3 vm2
-    1.1.1.4 vm3
+    1.1.1.1 iqd0
+    1.1.1.2 iqd1
+    1.1.1.3 iqd2
+    1.1.1.4 iqd3
     ```
 
 1. Install Oracle Java 7:
@@ -32,7 +32,7 @@ On each node in the cluster:
     ```
     [4s-boss]
     discovery = sole
-    nodes = vm0;vm1;vm2;vm3
+    nodes = iqd0;iqd1;iqd2;iqd3
     
     [trainbenchmark_cluster]
     port = 7890
