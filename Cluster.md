@@ -4,12 +4,12 @@ On each node in the cluster:
 
 1. Add the IP addresses of the machines to the `/etc/hosts` with a unique hostname for each machine.
 
-```
-1.1.1.1 vm0
-1.1.1.2 vm1
-1.1.1.3 vm2
-1.1.1.4 vm3
-```
+    ```
+    1.1.1.1 vm0
+    1.1.1.2 vm1
+    1.1.1.3 vm2
+    1.1.1.4 vm3
+    ```
 
 1. Install Oracle Java 7:
 
