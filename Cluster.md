@@ -31,6 +31,8 @@ On each node in the cluster:
     ...
     ```
 
+    If you wish to keep your existing passphrased SSH key, refer to [[Multiple SSH keys]].
+
 1. Install Oracle Java 7:
 
     ```bash
