@@ -36,4 +36,5 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
     * Maven integration for Scala IDE 0.4.3
 * Import existing projects from the `incqueryd` repository (search for nested projects).
 * Activate the **IncQuery-D** target platform. The workspace should not contain any compile errors now.
-* Run a new Eclipse application with VM arguments `-Xmx1024m -XX:MaxPermSize=512m` or use the `IncQuery-D Tooling.launch` in the `hu.bme.mit.incqueryd.tooling.feature` project.
+* Run the `IncQuery-D Tooling` launch configuration.
+  * Alternatively, you can run a new Eclipse application with VM arguments `-Xmx1024m -XX:MaxPermSize=512m` 
