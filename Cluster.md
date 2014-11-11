@@ -17,7 +17,7 @@ On each node in the cluster:
     1.1.1.4 iqd3
     ```
 
-1. Put the client's **passphraseless** SSH key on each node. If you need to generate one, run: 
+1. On the client, put the client's **passphraseless** SSH key on each node. If you need to generate one, run: 
 
     ```bash
     ssh-keygen -t rsa
