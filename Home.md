@@ -8,11 +8,12 @@ Please stick to these version as much as possible.
 
 ### Guides
 
-* [[Build]]
-* [[Tooling]]
-* [Setting up a cluster](Cluster)
+* [Prepare cluster](Cluster)
+* [Install IncQuery-D](Install)
+* [Define and evaluate queries](Usage)
 * [Lifecycle phases](Lifecycle)
 * [[Troubleshooting]]
+* [[Contribute]]
 
 ### Demos
 
