@@ -17,3 +17,7 @@
     * Uninstall
 
 Note: for installing, deploying and starting, you should always click the **arch** file in the **Package Explorer** and **not** in the arch editor.
+
+### Debugging Queries
+
+The `-debug` switch runs IncQuery-D in a single JVM -- both the coordinator and the Rete nodes run from in the same JVM. In this mode, the Eclipse debugger is able to work (e.g. jumping to breakpoint in the `hu.bme.mit.incqueryd.core` project).
