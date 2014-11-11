@@ -1,11 +1,12 @@
 ## Runtime
 
-* Clone the `incqueryd` repository and issue the following command:
-
 ```bash
-scripts/build.sh --resolveDependencies --noTooling
+cd ~/git
+git clone https://github.com/FTSRG/incqueryd.git
+cd incqueryd/scripts
+build.sh --resolveDependencies --noTooling
+initialize.sh
 ```
-* Run the `scripts/initialize.sh` to download the required Akka dependencies and build the runtime JAR files.
 
 ## Tooling
 
