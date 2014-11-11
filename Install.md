@@ -5,7 +5,7 @@
 ```bash
 scripts/build.sh --resolveDependencies --noTooling
 ```
-* Use the `scripts/initialize.sh` to download the required Akka dependencies and build the runtime JAR files.
+* Run the `scripts/initialize.sh` to download the required Akka dependencies and build the runtime JAR files.
 
 ## Tooling
 
