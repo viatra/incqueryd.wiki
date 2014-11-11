@@ -17,7 +17,7 @@
     * Stop
     * Uninstall
 
-Note: for installing, deploying and starting, you should always click the **arch** file in the **Package Explorer** and **not** in the arch editor.
+Note: for these commands, you should always click the file in the **Package Explorer** and **not** in the editor.
 
 ### Debugging Queries
 
