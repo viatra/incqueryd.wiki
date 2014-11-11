@@ -2,7 +2,7 @@ It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.c
 
 On each node in the cluster:
 
-1. Install SSH serve:
+1. Install SSH server:
 
    ```bash
    sudo apt-get install -y ssh
@@ -26,8 +26,8 @@ On each node in the cluster:
     Copy the key with the following command.
 
     ```bash
-    ssh-copy-id iqd0
-    ssh-copy-id iqd1
+    ssh-copy-id 1.1.1.1
+    ssh-copy-id 1.1.1.2
     ...
     ```
 
