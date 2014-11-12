@@ -1,4 +1,4 @@
-1. Run the Eclipse-based tooling IDE.
+1. Start the Eclipse-based tooling IDE.
 1. Create an Inventory Model file that describes your cluster.
 1. Create a file with the `rdfiq` extension for defining a query.
 1. Define the query. Upon saving the query, a recipe file is generated in the `recipes` directory.
@@ -13,7 +13,9 @@
     * Deploy
     * Start
     * Check
-1. If you don't need the query, clean up its resources with the following commands:
+1. Inspect the state of the system, press Ctrl+3 and issue the following commands:
+    * Show Dashboard
+1. If you don't need the query any more, clean up its resources with the following commands:
     * Stop
     * Uninstall
 
