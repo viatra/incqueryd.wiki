@@ -1,3 +1,9 @@
+1. Load the database. On any remote node, run:
+    ```bash
+cd 4store-graph-driver/scripts
+./4s-restart.sh
+./4s-import.sh models/railway-xform-1.ttl
+    ````
 1. Start the Eclipse-based tooling IDE.
 1. Create an Inventory Model file that describes your cluster.
 1. Create a file with the `rdfiq` extension for defining a query.
