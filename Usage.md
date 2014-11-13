@@ -1,4 +1,5 @@
 1. Load the database. On any remote node, run:
+
     ```bash
 cd 4store-graph-driver/scripts
 ./4s-restart.sh
