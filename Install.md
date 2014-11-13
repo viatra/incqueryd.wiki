@@ -4,7 +4,6 @@
 cd ~/git
 git clone https://github.com/FTSRG/incqueryd.git
 cd incqueryd/scripts
-./build.sh --resolveDependencies --noTooling
 ./initialize.sh
 ```
 
