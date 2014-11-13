@@ -76,4 +76,4 @@ IdentityFile ~/.ssh/incqueryd_id
     ssh-copy-id -i incqueryd_id 1.1.1.3
     ssh-copy-id -i incqueryd_id 1.1.1.4
     ```
-    Note: if you have a VirtualBox VM, follow [these instructions](http://wiredrevolution.com/virtualbox/setup-ssh-access-between-virtualbox-host-and-guest-vms).
+    Note: if your remote machine is a VirtualBox VM, follow [these instructions](http://wiredrevolution.com/virtualbox/setup-ssh-access-between-virtualbox-host-and-guest-vms).
