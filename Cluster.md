@@ -57,7 +57,9 @@ ssh-keygen -f ~/.ssh/incqueryd_id
 1. Make sure `~/.ssh/config` exists and it has the right permissions.
 
     ```bash
-chmod 600 ~/.ssh/config
+cd ~/.ssh
+touch config
+chmod 600 config
     ```
 1. Create an entry for the key in `~/.ssh/config`.
 
