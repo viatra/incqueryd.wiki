@@ -20,7 +20,7 @@ cd 4store-graph-driver/scripts
     * Deploy
     * Start
     * Check
-1. Inspect the state of the system on the Monitoring Dashboard. On the remote node containing the monitoring server, browse to http://localhost:8080/dashboard/monitoring.html
+1. Inspect the state of the system on the Monitoring Dashboard. On the remote node containing the monitoring server, browse to <http://localhost:8080/dashboard/monitoring.html>.
 1. If you don't need the query any more, clean up its resources with the following commands:
     * Stop
     * Uninstall
