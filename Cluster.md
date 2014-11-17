@@ -21,11 +21,11 @@ cd ~/.ssh
 touch config
 chmod 600 config
     ```
-1. Create entries for each node in `~/.ssh/config`.
+1. Create entries for each node in it.
 
     ```
 Host iqd0
-Hostname 1.1.1.1
+HostName 1.1.1.1
 User root
 Port 50022
 IdentityFile ~/.ssh/incqueryd_id
