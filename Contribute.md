@@ -16,8 +16,6 @@ The build is done by Maven. The architecture is built up from different projects
 * `runtime`, the server-side runtime. This is a pure Maven Java project. The current runtime also uses the `4store-graph-client` project.
 * `tooling`, the Eclipse-based tooling. This is a Maven Tycho project, consisting of Eclipse plug-ins and a target platform. The build artifact is an Eclipse update site with the tooling features.
 
-Note: if the build process cannot resolve the `emfjson` dependency, build it from source. Homepage: <https://github.com/ghillairet/emfjson>. Clone URI: <https://github.com/ghillairet/emfjson.git>
-
 ### Continuous integration
 
 Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
