@@ -22,7 +22,7 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
 
 ## Tooling
 
-* Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer).
+* Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
   * Product
     * Product Name: Eclipse DSL Tools
     * Product Version: Kepler
@@ -32,4 +32,7 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
     * Double-click project IncQuery-D
   * Variables
     * JRE 1.7 Location: `/usr/lib/jvm/default-java` (YMMV)
-* In the newly created & launched Eclipse, run the `IncQuery-D Tooling` launch configuration.
+* In the newly created & launched Eclipse:
+  * Wait for the setup to complete
+  * Clean the projects with compile errors
+  * Run the `IncQuery-D Tooling` launch configuration
