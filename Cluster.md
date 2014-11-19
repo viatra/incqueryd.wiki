@@ -24,7 +24,7 @@ chmod 600 config
 1. Create entries for each node in it.
 
     ```
-Host iqd0
+Host 1.1.1.1
 HostName 1.1.1.1
 User root
 Port 50022
