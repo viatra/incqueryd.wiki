@@ -4,7 +4,7 @@ It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.c
 
 ```bash
 git clone https://github.com/FTSRG/incqueryd.git
-incqueryd/scripts/cluster/configure-node.sh 1.1.1.1;1.1.1.2 # IP addresses of the cluster nodes, separated by semicolons
+incqueryd/scripts/cluster/configure-node.sh 192.168.27.128 # IP addresses of the cluster nodes, separated by semicolons
 ```
 
 ## Set up SSH access on the client
@@ -29,8 +29,8 @@ chmod 600 config
 1. Create entries for each node in it.
 
     ```
-Host iqd0
-HostName 1.1.1.1
+Host 192.168.27.128
+HostName 192.168.27.128
 User root
 Port 50022
 IdentityFile ~/.ssh/incqueryd_id
