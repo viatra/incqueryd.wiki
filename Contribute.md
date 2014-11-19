@@ -22,17 +22,15 @@ Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
 
 ## Tooling
 
-* Install [Eclipse Kepler for Java and DSL Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/keplersr2)
-* Increase the heap memory of Eclipse, e.g. add the following arguments to the launcher: `-showlocation -vmargs -Xms2G -Xmx4G -XX:MaxPermSize=256M`
-* Install the following plug-ins:
-  * <http://download.eclipse.org/technology/m2e/releases>
-    * m2e - Maven integration for Eclipse 1.5+ (1.4 will _not_ work as its Tycho Configurator plug-in was removed from the Marketplace)
-    * Press `Ctrl`+`3`, navigate to the **m2e Marketplace** and install the **Tycho Configurator**.
-  * <http://download.scala-ide.org/sdk/helium/e38/scala210/stable/site>
-    * Scala IDE for Eclipse 3.0.3
-  * <http://alchim31.free.fr/m2e-scala/update-site/>
-    * Maven integration for Scala IDE 0.4.3
-* Import existing projects from the `incqueryd` repository (search for nested projects).
-* Activate the **IncQuery-D** target platform. The workspace should not contain any compile errors now.
-* Run the `IncQuery-D Tooling` launch configuration.
-  * Alternatively, you can run a new Eclipse application with VM arguments `-Xmx1024m -XX:MaxPermSize=512m` 
+* Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer).
+ * Product
+  * Product Name: Eclipse DSL Tools
+  * Product Version: Kepler
+ * Projects
+  * Select catalog Github.com
+  * Add project with resource URI `https://raw.githubusercontent.com/FTSRG/incqueryd/master/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
+  * Double-click project IncQuery-D
+ * Variables (recommended)
+  * JRE 1.7 Location: /usr/lib/jvm/default-java
+  * Target Platform: Kepler
+* In the generated Eclipse, run the `IncQuery-D Tooling` launch configuration.
