@@ -17,7 +17,7 @@ ssh-keygen -f ~/.ssh/incqueryd_id
 1.  Copy the key to each remote node.
 
     ```bash
-    ssh-copy-id -i ~/.ssh/incqueryd_id -p 50022 root@1.1.1.1
+    ssh-copy-id -i ~/.ssh/incqueryd_id -p 50022 root@192.168.27.128
     ```
 1. Make sure `~/.ssh/config` exists and it has the right permissions.
 
