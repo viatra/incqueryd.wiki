@@ -1,4 +1,4 @@
-1. Load the database. On any remote node, run:
+1. Load the database. On any remote node, set up SSH access for all cluster nodes as described [here](https://github.com/FTSRG/incqueryd/wiki/Cluster), then run:
 
     ```bash
 cd 4store-graph-driver/scripts
