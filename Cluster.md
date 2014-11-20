@@ -20,6 +20,9 @@ ssh-keygen -f ~/.ssh/incqueryd_id
     ```bash
     ssh-copy-id -i ~/.ssh/incqueryd_id -p 50022 root@192.168.27.128
     ```
+
+    The password is `root`.
+
 1. Make sure `~/.ssh/config` exists and it has the right permissions.
 
     ```bash
