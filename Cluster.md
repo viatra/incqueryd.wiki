@@ -4,7 +4,8 @@ It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.c
 
 ```bash
 git clone https://github.com/FTSRG/incqueryd.git
-incqueryd/scripts/cluster/configure-node.sh 192.168.27.128 # IP addresses of the cluster nodes, separated by semicolons
+cd incqueryd/scripts/cluster
+./configure-node.sh 192.168.27.128 # IP addresses of the cluster nodes, separated by semicolons
 ```
 
 ## Set up SSH access on the client
