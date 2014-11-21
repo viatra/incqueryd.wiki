@@ -4,6 +4,7 @@
 git clone https://github.com/FTSRG/incqueryd.git
 incqueryd/scripts/initialize.sh
 ```
+This will prepare the Runtime Installer locally so that you can use the Tooling.
 
 ### Modules
 
