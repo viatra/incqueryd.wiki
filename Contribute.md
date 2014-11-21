@@ -1,9 +1,8 @@
 ## Build
 
-Clone the `incqueryd` repository and issue the following command:
-
 ```bash
-scripts/build.sh --resolveDependencies
+git clone https://github.com/FTSRG/incqueryd.git
+incqueryd/scripts/initialize.sh
 ```
 
 ### Modules
