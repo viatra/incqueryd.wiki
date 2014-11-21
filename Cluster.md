@@ -3,8 +3,9 @@ It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.c
 ## On each node in the cluster
 
 ```bash
-git clone https://github.com/FTSRG/incqueryd.git
-cd incqueryd/scripts/cluster
+wget https://build.inf.mit.bme.hu/jenkins/job/IncQuery-D%20Runtime/lastSuccessfulBuild/artifact/scripts/cluster/*zip*/cluster.zip
+unzip cluster.zip
+cd cluster
 ./configure-node.sh 192.168.27.128 # IP addresses of the cluster nodes, separated by semicolons
 ```
 
