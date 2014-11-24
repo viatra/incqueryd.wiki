@@ -3,7 +3,7 @@ Prerequisite: a Linux distribution with APT. Recommended: [Ubuntu 14.04 Server](
 ## On each node in the cluster
 
 ```bash
-wget https://build.inf.mit.bme.hu/jenkins/job/IncQuery-D%20Runtime/lastSuccessfulBuild/artifact/scripts/cluster/*zip*/cluster.zip
+wget https://build.inf.mit.bme.hu/jenkins/job/IncQuery-D_Runtime/lastSuccessfulBuild/artifact/scripts/cluster/*zip*/cluster.zip
 unzip cluster.zip
 cd cluster
 ./configure-node.sh 192.168.27.128 # IP addresses of the cluster nodes, separated by semicolons
