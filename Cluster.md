@@ -1,4 +1,4 @@
-It is recommended to use [Ubuntu 14.04 Server machines](http://releases.ubuntu.com/14.04/).
+Prerequisite: a Linux distribution with APT. Recommended: [Ubuntu 14.04 Server](http://releases.ubuntu.com/14.04/).
 
 ## On each node in the cluster
 
