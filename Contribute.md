@@ -18,6 +18,8 @@
  * Prepare the Runtime Installer locally by running `<installation location>/git/incqueryd/scripts/initialize.sh`
  * In Preferences > IncQuery-D, set the runtime installer path to `<installation location>/git/incqueryd`
 
+## Understand the build
+
 ### Modules
 
 The build is done by Maven. The architecture is built up from different projects in various repositories. Each one has a `scripts/build.sh` script to initiate its build process.
