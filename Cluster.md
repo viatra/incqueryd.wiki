@@ -1,5 +1,13 @@
 Prerequisite: a Linux distribution with APT. Recommended: [Ubuntu 14.04 Server](http://releases.ubuntu.com/14.04/).
 
+On each node in the cluster:
+
+```bash
+source <(curl -s https://github.com/FTSRG/incqueryd/blob/master/BootstrapAgent/start.sh)
+```    
+
+# Old
+
 ## On each node in the cluster
 
 ```bash
