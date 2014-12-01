@@ -6,7 +6,7 @@ On each node in the cluster:
 source <(curl -s https://raw.githubusercontent.com/FTSRG/incqueryd/master/BootstrapAgent/start.sh)
 ```    
 
-# Depreceated
+# Deprecated
 
 ## On each node in the cluster
 
