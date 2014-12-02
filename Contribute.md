@@ -14,9 +14,14 @@
   * Wait for the setup to complete
   * Clean the projects with compile errors
   * Run the `IncQuery-D Tooling` launch configuration
-* Configure developer mode in the tooling
- * Prepare the Runtime Installer locally by running `<installation location>/git/incqueryd/scripts/initialize.sh`
- * In Preferences > IncQuery-D, set the runtime installer path to `<installation location>/git/incqueryd`
+
+## Setup runtime locally
+
+```bash
+cd scripts
+./initialize.sh
+./start.sh
+```
 
 ## Understand the build
 
