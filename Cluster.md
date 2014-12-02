@@ -3,7 +3,7 @@ Prerequisite: a Linux distribution with APT. Recommended: [Ubuntu 14.04 Server](
 On each node in the cluster:
 
 ```bash
-source <(curl -s https://raw.githubusercontent.com/FTSRG/incqueryd/master/BootstrapAgent/start.sh)
+source <(curl -s https://raw.githubusercontent.com/FTSRG/incqueryd/issues/8/BootstrapAgent/start.sh)
 ```    
 
 # Deprecated
