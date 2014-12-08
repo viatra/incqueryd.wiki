@@ -27,7 +27,7 @@ cd scripts
 
 ### Modules
 
-The build is done by Maven. The architecture is built up from different projects in various repositories. Each one has a `scripts/build.sh` script to initiate its build process.
+The build is done by Maven. The architecture is built up from different projects. Each project has a `scripts/build.sh` script to initiate its build process.
 
 * `arch`, the architecture description metamodel. This is an Eclipse plug-in project. Both the `runtime` and the `tooling` have a dependecy on this project.
 * `allocation`, the project for allocating IQD in a cluster.
