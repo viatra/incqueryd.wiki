@@ -15,13 +15,21 @@
   * Clean the projects with compile errors
   * Run the `IncQuery-D Tooling` launch configuration
 
-## Setup runtime locally
+## Running the integration test
 
-```bash
-cd scripts
-./initialize.sh
-./start.sh
-```
+* Configure which inventory and recipe to use
+  * TODO
+
+### Production
+
+* [[Set up your cluster|Cluster]]
+* Describe it in an inventory file
+* Run `ITProduction`
+
+### Development
+
+* Run ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
+* Run `ITDevelopment`
 
 ## Understand the build
 
