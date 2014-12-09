@@ -9,7 +9,7 @@
     * Add project with resource URI `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
     * Double-click project IncQuery-D
   * Variables
-    * JRE 1.7 Location: `/usr/lib/jvm/default-java` (YMMV)
+    * JRE 1.7 Location. Typical location are `/usr/lib/jvm/default-java` and `/usr/lib/jvm/java-7-oracle/` (YMMV)
 * In the newly created & launched Eclipse:
   * Wait for the setup to complete
   * Clean the projects with compile errors
