@@ -18,7 +18,11 @@
 
 ### Development
 
-* Run ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
+* In the project root, run:
+```bash
+mvn clean install
+hu.bme.mit.incqueryd.runtime/scripts/start.sh
+```
 * Run `ITDevelopment` as JUnit test
 
 ### Production
@@ -28,18 +32,6 @@
   * TODO
 * Run `ITProduction` as JUnit test
 
-## Understand the build
-
-### Modules
-
-The build is done by Maven. The architecture is built up from different projects. Each project has a `scripts/build.sh` script to initiate its build process.
-
-* `arch`, the architecture description metamodel. This is an Eclipse plug-in project. Both the `runtime` and the `tooling` have a dependecy on this project.
-* `allocation`, the project for allocating IQD in a cluster.
-* `stats`, the project for calculating the statistics required for the allocation optimizer.
-* `runtime`, the server-side runtime. This is a pure Maven Java project. The current runtime also uses the `4store-graph-client` project.
-* `tooling`, the Eclipse-based tooling. This is a Maven Tycho project, consisting of Eclipse plug-ins and a target platform. The build artifact is an Eclipse update site with the tooling features.
-
-### Continuous integration
+## Continuous integration
 
 Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
