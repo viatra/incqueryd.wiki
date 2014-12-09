@@ -17,13 +17,14 @@
 
 ## Running the integration test
 
-* Configure which inventory and recipe to use
+* Configure which recipe to use
   * TODO
 
 ### Production
 
 * [[Set up your cluster|Cluster]]
-* Describe it in an inventory file
+* Describe it in an inventory file and specify it
+  * TODO
 * Run `ITProduction`
 
 ### Development
