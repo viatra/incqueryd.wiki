@@ -19,10 +19,10 @@
 ### Development
 
 * In the project root, run:
-```bash
-mvn clean install
-hu.bme.mit.incqueryd.runtime/scripts/start.sh
-```
+    ```bash
+    mvn clean install
+    hu.bme.mit.incqueryd.runtime/scripts/start.sh
+    ```
 * Run `ITDevelopment` as JUnit test
 
 ### Production
