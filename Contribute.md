@@ -1,15 +1,15 @@
 ## Install development environment
 
 * Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
-  * Product
-    * Product Name: Eclipse DSL Tools
-    * Product Version: Kepler
-  * Projects
-    * Select catalog Github.com
-    * Add project with resource URI `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
-    * Double-click project IncQuery-D
-  * Variables
-    * JRE 1.7 Location. Typical location are `/usr/lib/jvm/default-java` and `/usr/lib/jvm/java-7-oracle/` (YMMV)
+  * **Product**
+    * **Product Name:** Eclipse DSL Tools
+    * **Product Version:** Kepler
+  * **Projects**
+    * Select catalog **Github.com**
+    * Use the **green plus button** to **Add a project to the use project of the selected catalog**. Set the **Resource URI** to  `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
+    * Double-click project **IncQuery-D**
+  * **Variables**
+    * **JRE 1.7 Location**. Typical locations are `/usr/lib/jvm/default-java` and `/usr/lib/jvm/java-7-oracle/` (YMMV)
 * In the newly created & launched Eclipse:
   * Wait for the setup to complete
   * Clean the projects with compile errors
