@@ -6,31 +6,27 @@
     * Product Version: Kepler
   * Projects
     * Select catalog Github.com
-    * Add project with resource URI `https://raw.githubusercontent.com/FTSRG/incqueryd/master/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
+    * Add project with resource URI `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
     * Double-click project IncQuery-D
   * Variables
     * JRE 1.7 Location: `/usr/lib/jvm/default-java` (YMMV)
 * In the newly created & launched Eclipse:
   * Wait for the setup to complete
   * Clean the projects with compile errors
-  * Run the `IncQuery-D Tooling` launch configuration
 
-## Running the integration test
+## Run the integration test
 
-* Configure which recipe to use
-  * TODO
+### Development
+
+* Run ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
+* Run `ITDevelopment` as JUnit test
 
 ### Production
 
 * [[Set up your cluster|Cluster]]
 * Describe it in an inventory file and specify it
   * TODO
-* Run `ITProduction`
-
-### Development
-
-* Run ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
-* Run `ITDevelopment`
+* Run `ITProduction` as JUnit test
 
 ## Understand the build
 
