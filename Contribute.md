@@ -18,7 +18,7 @@
 
 ### Development
 
-* In the project root, run:
+* In the git repo root, run:
 
     ```bash
     mvn clean install
