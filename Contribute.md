@@ -18,7 +18,9 @@
 
 ### Development
 
-* In the git repo root, run:
+* Run the Infrastructure Agent in one of the following ways:
+  * Run the *Infrastructure Agent* launch config
+  * In the git repo root, run:
 
     ```bash
     mvn clean install
