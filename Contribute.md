@@ -28,7 +28,7 @@ mvn clean install
   * ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
 * Run the integration test in one of the following ways:
   * Run `ITDevelopment` as JUnit test
-  * ```mvn verify -Dtest=ITDevelopment```
+  * ```hu.bme.mit.incqueryd.test/scripts/test.sh```
 
 ### Production
 
