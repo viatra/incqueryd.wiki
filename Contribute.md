@@ -18,16 +18,17 @@
 
 ### Development
 
+* Build the runtime:
+```
+cd <git repo root>
+mvn clean install
+```
 * Run the Infrastructure Agent in one of the following ways:
   * Run the *Infrastructure Agent* launch config
-  * In the git repo root, run:
-
-    ```bash
-    mvn clean install
-    hu.bme.mit.incqueryd.runtime/scripts/start.sh
-    ```
-
-* Run `ITDevelopment` as JUnit test
+  * ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
+* Run the integration test in one of the following ways:
+  * Run `ITDevelopment` as JUnit test
+  * ```mvn verify -Dtest=ITDevelopment```
 
 ### Production
 
