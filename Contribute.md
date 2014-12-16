@@ -27,7 +27,7 @@ mvn clean install
   * Run the *Infrastructure Agent* launch config
   * ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
 * Run the integration test in one of the following ways:
-  * Run `ITDevelopment` as JUnit test
+  * Run the *Integration Test (Development)* launch config
   * ```hu.bme.mit.incqueryd.test/scripts/test.sh```
 
 ### Production
