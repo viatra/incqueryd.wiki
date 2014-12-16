@@ -18,7 +18,7 @@
 
 ### Development
 
-* Build the runtime:
+* Build the runtime (you have to do this after every code change, Eclipse's incremental build is not enough):
 ```
 cd <git repo root>
 mvn clean install
