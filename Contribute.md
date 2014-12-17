@@ -18,17 +18,18 @@
 
 ### Development
 
-* Build the runtime (you have to do this after every code change, Eclipse's incremental build is not enough):
+#### Alternative 1: Command line
+
 ```
-cd <git repo root>
-mvn clean install
+scripts/build-and-test.sh
 ```
-* Run the Infrastructure Agent in one of the following ways:
-  * Run the *Infrastructure Agent* launch config
-  * ```hu.bme.mit.incqueryd.runtime/scripts/start.sh```
-* Run the integration test in one of the following ways:
-  * Run the *Integration Test (Development)* launch config
-  * ```hu.bme.mit.incqueryd.test/scripts/test.sh```
+
+#### Alternative 2: Eclipse
+
+Run the following launch configs in order:
+* Build
+* Infrastructure Agent
+* Integration Test (Development)
 
 ### Production
 
