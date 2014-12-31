@@ -21,15 +21,16 @@
 #### Alternative 1: Command line
 
 ```
-scripts/build-and-test.sh
+scripts/build-and-test.sh <your IP>
 ```
 
 #### Alternative 2: Eclipse
 
-Run the following launch configs in order:
-* Build
-* Infrastructure Agent
-* Integration Test (Development)
+* Duplicate the *Integration Test (Development)* launch config, make it a local file and change the IP address to yours.
+* Run the following launch configs in order:
+  * *Build*
+  * *Infrastructure Agent*
+  * your clone of *Integration Test (Development)*
 
 ### Production
 
