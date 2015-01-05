@@ -16,6 +16,12 @@
 
 ## Run the integration test
 
+### Prerequisites
+
+* [Docker](https://www.docker.com)
+  * [ability to run without sudo](http://askubuntu.com/a/477554/42551)
+* Maven
+
 ### Development
 
 #### Alternative 1: Command line
