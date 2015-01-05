@@ -27,6 +27,7 @@
 #### Alternative 1: Command line
 
 ```
+scripts/resolve-dependencies.sh
 scripts/build-and-test.sh <your IP>
 ```
 
