@@ -33,7 +33,7 @@ scripts/build-and-test.sh <your IP>
 
 #### Alternative 2: Eclipse
 
-* Duplicate the *Integration Test (Development)* launch config, make it a local file and change the IP address to yours.
+* Duplicate the *Integration Test (Development) - Sample* launch config, make it a local file and change the IP address to yours.
 * Run the following launch configs in order:
   * *Build*
   * *Infrastructure Agent*
