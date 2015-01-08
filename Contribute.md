@@ -37,7 +37,7 @@ scripts/build-and-test.sh <your IP>
 * Run the following launch configs in order:
   * *Build*
   * *Infrastructure Agent*
-  * your clone of *Integration Test (Development)*
+  * your clone of the aforementioned integration test launch config
 
 ### Production
 
