@@ -18,9 +18,9 @@
 
 ### Prerequisites
 
+* Maven
 * [Docker](https://www.docker.com)
   * [ability to run without sudo](http://askubuntu.com/a/477554/42551)
-* Maven
 
 ### Development
 
