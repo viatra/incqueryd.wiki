@@ -1,5 +1,7 @@
 ## Install development environment
 
+### Eclipse
+
 * Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
   * **Product**
     * **Product Name:** Eclipse DSL Tools
@@ -13,6 +15,11 @@
 * In the newly created & launched Eclipse:
   * Wait for the setup to complete
   * Clean the projects with compile errors
+
+### IntelliJ IDEA
+
+* Clone the repo
+* Import project > select repo root > Import project from external model: Maven
 
 ## Run the integration test
 
