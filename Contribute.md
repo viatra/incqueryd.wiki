@@ -19,9 +19,7 @@
 ### IntelliJ IDEA
 
 * Clone the repo
-* Import project > select repo root > Import project from external model: Maven
-* Recommended options:
-  * Automatically download sources
+* Open... > select repo root
 
 ## Run the integration test
 
