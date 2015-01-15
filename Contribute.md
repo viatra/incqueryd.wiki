@@ -20,6 +20,8 @@
 
 * Clone the repo
 * Import project > select repo root > Import project from external model: Maven
+* Recommended options:
+  * Automatically download sources
 
 ## Run the integration test
 
@@ -38,7 +40,7 @@ scripts/resolve-dependencies.sh
 scripts/build-and-test.sh <your IP>
 ```
 
-#### Alternative 2: Eclipse
+#### Alternative 2: Eclipse/IDEA
 
 * Duplicate the *Integration Test (Development) - Sample* launch config, make it a local file and change the IP address to yours.
 * Run the following launch configs in order:
