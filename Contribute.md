@@ -18,6 +18,7 @@
 
 ### IntelliJ IDEA
 
+* Install the Scala plugin
 * Clone the repo
 * Open... > select repo root
 
