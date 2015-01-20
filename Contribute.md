@@ -24,33 +24,16 @@
 
 ## Run the integration test
 
-### Prerequisites
+### Debug mode
 
-* Maven
-* [Docker](https://www.docker.com) (`sudo apt-get install docker.io` for Ubuntu)
-  * [ability to run without sudo](http://askubuntu.com/a/477554/42551)
+In Eclipse/IDEA:
 
-    ```bash
-    sudo gpasswd -a ${USER} docker
-    sudo service docker.io restart
-    newgrp docker
-    ```
-* Note that on Mint, you have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
+* Duplicate the *Integration Test (Debug) - Sample* launch config, make it a local file and change the IP address to yours.
+* Run it
 
-    ```bash
-    sudo apt-get update && sudo apt-get install cgroup-lite apparmor
-    ```
+### Development mode without docker
 
-### Development
-
-#### Alternative 1: Command line
-
-```
-scripts/resolve-dependencies.sh
-scripts/build-and-test.sh <your IP>
-```
-
-#### Alternative 2: Eclipse/IDEA
+In Eclipse/IDEA:
 
 * Duplicate the *Integration Test (Development) - Sample* launch config, make it a local file and change the IP address to yours.
 * Run the following launch configs in order:
@@ -58,12 +41,37 @@ scripts/build-and-test.sh <your IP>
   * *Infrastructure Agent*
   * your clone of the aforementioned integration test launch config
 
-### Production
+### Development mode with docker
 
-* [[Set up your cluster|Cluster]]
-* Describe it in an inventory file and specify it
-  * TODO
-* Run `ITProduction` as JUnit test
+Install docker:
+
+```bash
+sudo apt-get install docker.io
+```
+
+On Mint, you have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
+
+```bash
+sudo apt-get update && sudo apt-get install cgroup-lite apparmor
+```
+
+Configure it to run without sudo (http://askubuntu.com/a/477554/42551):
+
+```bash
+sudo apt-get install docker.io
+sudo gpasswd -a ${USER} docker
+sudo service docker.io restart
+newgrp docker
+```
+
+Run:
+
+```bash
+scripts/resolve-dependencies.sh
+scripts/build-and-test.sh <your IP>
+```
+
+On Mac OS X, the IP must be the host-only IP of the boot2docker VM, as output by `boot2docker ip`.
 
 ## Continuous integration
 
