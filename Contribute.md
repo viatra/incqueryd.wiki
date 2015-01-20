@@ -27,7 +27,7 @@
 ### Prerequisites
 
 * Maven
-* [Docker](https://www.docker.com)
+* [Docker](https://www.docker.com) (`sudo apt-get install docker.io` for Ubuntu)
   * [ability to run without sudo](http://askubuntu.com/a/477554/42551)
 
 ### Development
