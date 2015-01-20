@@ -20,7 +20,7 @@
 
 * **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**.
 * Clone the repo
-* **Open...** | select repo root
+* **Import Project...** | select repo root | using Maven model
 
 ## Run the integration test
 
