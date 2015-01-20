@@ -58,7 +58,6 @@ sudo apt-get update && sudo apt-get install cgroup-lite apparmor
 Configure it to run without sudo (http://askubuntu.com/a/477554/42551):
 
 ```bash
-sudo apt-get install docker.io
 sudo gpasswd -a ${USER} docker
 sudo service docker.io restart
 newgrp docker
