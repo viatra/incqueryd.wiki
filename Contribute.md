@@ -30,6 +30,12 @@
 * [Docker](https://www.docker.com) (`sudo apt-get install docker.io` for Ubuntu)
   * [ability to run without sudo](http://askubuntu.com/a/477554/42551)
 
+    ```bash
+    sudo gpasswd -a ${USER} docker
+    sudo service docker.io restart
+    newgrp docker
+    ```
+
 ### Development
 
 #### Alternative 1: Command line
