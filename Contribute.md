@@ -18,9 +18,9 @@
 
 ### IntelliJ IDEA
 
-* Install the Scala plugin
+* **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**.
 * Clone the repo
-* Open... > select repo root
+* **Open...** | select repo root
 
 ## Run the integration test
 
