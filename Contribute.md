@@ -19,8 +19,13 @@
 ### IntelliJ IDEA
 
 * **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**.
-* Clone the repo
-* `git checkout issues/35`
+* Clone the repo:
+
+    ```bash
+git clone https://github.com/FTSRG/incqueryd.git
+cd incqueryd
+git checkout issues/35
+````
 * **Import Project...** | select repo root | Import project from external model: Maven
 
 ## Run the integration test
