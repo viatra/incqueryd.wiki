@@ -49,7 +49,7 @@ Install docker:
 sudo apt-get install docker.io
 ```
 
-On Mint, you have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
+On Mint, you also have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
 
 ```bash
 sudo apt-get update && sudo apt-get install cgroup-lite apparmor
