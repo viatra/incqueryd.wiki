@@ -45,6 +45,7 @@ In Eclipse/IDEA:
 * Run the following launch configs in order:
   * *Build*
   * *Infrastructure Agent*
+  * *Actor Service*
   * your clone of the aforementioned integration test launch config
 
 ### Development mode with docker
