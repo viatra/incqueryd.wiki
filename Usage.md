@@ -1,3 +1,5 @@
+**These are instructions for the master branch. To be replaced when the rewrite is done.**
+
 1. Load the database. On every remote node, set up SSH access for every node as described [here](https://github.com/FTSRG/incqueryd/wiki/Cluster), then run:
 
     ```bash
