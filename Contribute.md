@@ -30,20 +30,11 @@ git checkout issues/35
 
 ## Run the integration test
 
-### Debug mode
+### Development mode without docker (debuggable)
 
 In Eclipse/IDEA:
 
-* Duplicate the *Integration Test (Debug) - Sample* launch config, make it a local file and change the IP address to yours.
-* Run the following launch configs in order:
-  * *Actor Service*
-  * your clone of the aforementioned integration test launch config
-
-### Development mode without docker
-
-In Eclipse/IDEA:
-
-* Duplicate the *Integration Test (Development) - Sample* launch config, make it a local file and change the IP address to yours.
+* Duplicate the *Integration Test - Sample* launch config, make it a local file and change the IP address to yours.
 * Run the following launch configs in order:
   * *Infrastructure Agent*
   * *Actor Service*
