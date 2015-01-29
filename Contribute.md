@@ -45,7 +45,6 @@ In Eclipse/IDEA:
 
 * Duplicate the *Integration Test (Development) - Sample* launch config, make it a local file and change the IP address to yours.
 * Run the following launch configs in order:
-  * *Build*
   * *Infrastructure Agent*
   * *Actor Service*
   * your clone of the aforementioned integration test launch config
