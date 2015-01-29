@@ -35,7 +35,9 @@ git checkout issues/35
 In Eclipse/IDEA:
 
 * Duplicate the *Integration Test (Debug) - Sample* launch config, make it a local file and change the IP address to yours.
-* Run it
+* Run the following launch configs in order:
+  * *Actor Service*
+  * your clone of the aforementioned integration test launch config
 
 ### Development mode without docker
 
