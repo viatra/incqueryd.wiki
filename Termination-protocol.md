@@ -2,7 +2,8 @@
 
 (Used in the IncQuery-D benchmarks for BigMDE13 and MODELS14).
 
-TerminationMessage class
+`TerminationMessage` class
+
 ```java
 import scala.collection.immutable.Stack;
 import akka.actor.ActorRef;
@@ -18,7 +19,8 @@ public class TerminationMessage extends ReteCommunicationMessage {
 }
 ```
 
-ReteActor class
+`ReteActor` class
+
 ```scala
 
 class ReteActor extends Actor {
