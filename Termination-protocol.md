@@ -3,6 +3,22 @@
 (Used in the IncQuery-D benchmarks for BigMDE13 and MODELS14).
 
 ```scala
+import scala.collection.immutable.Stack;
+import akka.actor.ActorRef;
+
+public class TerminationMessage extends ReteCommunicationMessage {
+
+	private static final long serialVersionUID = 1L;
+
+	public TerminationMessage(final Stack<ActorRef> route) {
+		super(route);
+	}
+
+}
+```
+
+ReteActor
+```scala
 
 class ReteActor extends Actor {
 
