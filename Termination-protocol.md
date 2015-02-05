@@ -9,6 +9,17 @@ class ReteActor extends Actor {
   // throttle termination protocol
   val throttle = false
 
+  def update(updateMessage: UpdateMessage) = {
+    // ...
+
+    reteNode match {
+      case node: ProductionNode => {
+        if (subscribers.isEmpty()) terminationProtocol(new TerminationMessage(updateMessage.getRoute))
+      }
+      case _ => {}
+    }
+  }
+
   def terminationProtocol(terminationMessage: TerminationMessage): Unit = {
     val route = terminationMessage.getRoute
 
