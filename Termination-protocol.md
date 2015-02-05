@@ -1,4 +1,4 @@
-# Old termination protocol
+### Old termination protocol
 
 (Used in the IncQuery-D benchmarks for BigMDE13 and MODELS14).
 
@@ -54,9 +54,13 @@ class ReteActor extends Actor {
   }
 
   def receive = {
+    // ...
+    case updateMessage: UpdateMessage => update(updateMessage)
     case terminationMessage: TerminationMessage => terminationProtocol(terminationMessage)
     case _ => {}
   }
 
 }
 ```
+
+1. 
