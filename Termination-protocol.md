@@ -27,7 +27,10 @@ class ReteActor extends Actor {
   val throttle = false
 
   def update(updateMessage: UpdateMessage) = {
+    // do the calculations
     // ...
+
+    sendToSubscribers(changeSet, updateMessage.getRoute)
 
     reteNode match {
       case node: ProductionNode => {
@@ -35,6 +38,31 @@ class ReteActor extends Actor {
       }
       case _ => {}
     }
+  }
+
+  def sendToSubscribers(changeSet: ChangeSet, senderStack: Stack[ActorRef]) = {
+    if (changeSet != null) {
+      updateMessageCount += 1
+    }
+
+    subscribers.entrySet.foreach(entry => {
+      val subscriber = entry.getKey
+      val slot = entry.getValue
+
+      val propagatedRoute = senderStack.push(self)
+      val updateMessage = new UpdateMessage(changeSet, slot, propagatedRoute)
+
+      // @formatter:off
+      println(logPrefix + self + "\n"
+        + logPrefix + "  " + "Sending to " + subscriber + "\n"
+        + logPrefix + "  " + changeSet.getChangeType + " changeset, " + changeSet.getTuples.size + " tuples\n"
+        + logPrefix + "  " + "Propagated route: " + propagatedRoute + "\n")
+      // @formatter:on
+
+      subscriber ! updateMessage
+    })
+
+    if (changeSet != null) changesCount += changeSet.getTuples.size // In case it's not a production node
   }
 
   def terminationProtocol(terminationMessage: TerminationMessage): Unit = {
@@ -63,4 +91,10 @@ class ReteActor extends Actor {
 }
 ```
 
+1. Upon receiving an update message, the `update` methods does the calculations (e.g. join,  filtering, etc.). If the node is a production node, 
 1. 
+
+Known issues:
+* If the network has multiple production nodes (e.g. as a result of multiple patterns in the `rdfiq` definition), the protocol will not work.
+* Recursive patterns are not considered.
+* Fragmentation of update messages (e.g. send two 1M changesets instead of a 2M changeset) is not considered.
