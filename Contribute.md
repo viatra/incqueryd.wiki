@@ -8,8 +8,7 @@
     * **Product Version:** Kepler
   * **Projects**
     * Select catalog **Github.com**
-    * Use the **green plus button** to **Add a project to the user project of the selected catalog**
-    * Set the **Resource URI** to `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
+    * Use the **green plus button** to **Add a project to the user project of the selected catalog** with **Resource URI** `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
     * Double-click project **IncQuery-D**
   * **Variables**
     * **JRE 1.7 Location**. Typical locations are `/usr/lib/jvm/default-java` or `/usr/lib/jvm/java-7-oracle/` (YMMV)
