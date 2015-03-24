@@ -2,23 +2,24 @@
 
 ### Eclipse
 
-* Run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
+* Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
   * **Product**
     * **Product Name:** Eclipse DSL Tools
     * **Product Version:** Kepler
   * **Projects**
     * Select catalog **Github.com**
-    * Use the **green plus button** to **Add a project to the use project of the selected catalog**. Set the **Resource URI** to  `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
+    * Use the **green plus button** to **Add a project to the user project of the selected catalog**
+    * Set the **Resource URI** to `https://raw.githubusercontent.com/FTSRG/incqueryd/issues/35/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
     * Double-click project **IncQuery-D**
   * **Variables**
-    * **JRE 1.7 Location**. Typical locations are `/usr/lib/jvm/default-java` and `/usr/lib/jvm/java-7-oracle/` (YMMV)
+    * **JRE 1.7 Location**. Typical locations are `/usr/lib/jvm/default-java` or `/usr/lib/jvm/java-7-oracle/` (YMMV)
 * In the newly created & launched Eclipse:
   * Wait for the setup to complete
   * Clean the projects with compile errors
 
 ### IntelliJ IDEA
 
-* **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**.
+* **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**
 * Clone the repo:
 
     ```bash
@@ -42,13 +43,15 @@ In Eclipse/IDEA:
 
 ### Development mode with docker
 
+#### Prepare
+
 Install docker:
 
 ```bash
 sudo apt-get install docker.io
 ```
 
-On Mint, you also have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
+On Linux Mint, you also have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
 
 ```bash
 sudo apt-get update && sudo apt-get install cgroup-lite apparmor
@@ -62,10 +65,15 @@ sudo service docker.io restart
 newgrp docker
 ```
 
-Run:
+Install the dependencies:
 
 ```bash
 scripts/resolve-dependencies.sh
+```
+
+#### Test
+
+```bash
 scripts/build-and-test.sh <your IP>
 ```
 
