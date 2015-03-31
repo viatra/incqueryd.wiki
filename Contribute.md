@@ -29,8 +29,7 @@ cd incqueryd
 
 ## Run the integration test
 
-* Install Maven 3+
-* Describe your inventory in a JSON file. (To see how it should look like, run the integration test with an empty inventory file.)
+Describe your inventory in a JSON file. (To see how it should look like, run the integration test with an empty inventory file.)
 
 ### Development mode without docker (debuggable)
 
@@ -67,6 +66,11 @@ sudo gpasswd -a ${USER} docker
 sudo service docker.io restart
 newgrp docker
 ```
+
+Install Maven 3+:
+
+```bash
+sudo apt-get install maven```
 
 Install the dependencies:
 
