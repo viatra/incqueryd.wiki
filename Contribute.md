@@ -29,7 +29,8 @@ cd incqueryd
 
 ## Run the integration test
 
-Describe your inventory in a JSON file. Run the integration test to see a sample.
+* Install Maven 3+
+* Describe your inventory in a JSON file. (To see how it should look like, run the integration test with an empty inventory file.)
 
 ### Development mode without docker (debuggable)
 
