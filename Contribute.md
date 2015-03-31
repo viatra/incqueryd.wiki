@@ -70,7 +70,8 @@ newgrp docker
 Install Maven 3+:
 
 ```bash
-sudo apt-get install maven```
+sudo apt-get install maven
+```
 
 Install the dependencies:
 
