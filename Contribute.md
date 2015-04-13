@@ -4,7 +4,7 @@
 
 * Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
   * **Product**
-    * **Product Name:** Eclipse DSL Tools
+    * **Product Name:** Eclipse for Java Developers
     * **Product Version:** Kepler
   * **Projects**
     * Select catalog **Github.com**
@@ -12,8 +12,9 @@
     * Double-click project **IncQuery-D**
   * **Variables**
     * **JRE 1.7 Location**. Typical locations are `/usr/lib/jvm/default-java` or `/usr/lib/jvm/java-7-oracle/` (YMMV)
+    * Target Platform: **Kepler**
 * In the newly created & launched Eclipse:
-  * Wait for the setup to complete
+  * Wait for the setup & build to complete
   * Clean the projects with compile errors
 
 ### IntelliJ IDEA
