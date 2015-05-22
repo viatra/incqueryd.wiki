@@ -71,7 +71,8 @@ cd scripts
 ### Eclipse
 
 * Run `scripts/build.sh`
-* Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`, this will output the Actor Service IP
+* Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`
+* Run `echo $(docker inspect --format="{{.NetworkSettings.IPAddress}}" incqueryd)`, this will output the Actor Service IP
 * Duplicate the *Integration Test - Sample* launch config, make it local, set the argument `actorServiceIp` to this IP and run it
 
 #### Command line
