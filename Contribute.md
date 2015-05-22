@@ -76,7 +76,7 @@ cd scripts
 
 #### Command line
 
-* Run `scripts/build-test.sh`
+* Run `scripts/build-and-test.sh`
 
 ## Continuous integration
 
