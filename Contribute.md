@@ -58,17 +58,25 @@ Install Maven 3+:
 sudo apt-get install maven
 ```
 
-Install the dependencies:
+Build the dependencies and IncQuery-D:
 
 ```bash
-scripts/resolve-dependencies.sh
+cd scripts
+./resolve-dependencies.sh
+./build.sh
 ```
 
 ### Test
 
-```bash
-scripts/build-and-test.sh
-```
+### Eclipse
+
+* Run `scripts/build.sh`
+* Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`, this will output the Actor Service IP
+* Duplicate the *Integration Test - Sample* launch config, make it local, set the argument `actorServiceIp` to this IP and run it
+
+#### Command line
+
+* Run `scripts/build-test.sh`
 
 ## Continuous integration
 
