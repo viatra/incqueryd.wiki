@@ -30,23 +30,7 @@ cd incqueryd
 
 ## Run the integration test
 
-Describe your inventory in a JSON file. (To see how it should look like, run the integration test with an empty inventory file.)
-
-### Development mode without docker (debuggable)
-
-In Eclipse/IDEA:
-
-* Duplicate the *Integration Test - Sample* launch config, make it a local file and change the inventory path to point to the inventory file you created
-* Run the following launch configs in order:
-  * *Infrastructure Agent*
-  * *Actor Service*
-  * your clone of the aforementioned integration test launch config
-
-### Development mode with docker
-
-If you use a boot2docker VM, the inventory file must contain its host-only IP, as output by `boot2docker ip`.
-
-#### Prepare
+### Prepare
 
 Install docker:
 
@@ -80,10 +64,10 @@ Install the dependencies:
 scripts/resolve-dependencies.sh
 ```
 
-#### Test
+### Test
 
 ```bash
-scripts/build-and-test.sh <inventory path>
+scripts/build-and-test.sh
 ```
 
 ## Continuous integration
