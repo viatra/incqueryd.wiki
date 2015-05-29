@@ -68,7 +68,7 @@ cd scripts
 
 ### Test
 
-### Eclipse
+#### Eclipse
 
 * Run `scripts/build.sh`
 * Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`
