@@ -1,8 +1,6 @@
 ### User Guide
 
-* [Prepare cluster](Cluster)
-* [Install IncQuery-D](Install)
-* [Define and evaluate queries](Usage)
+* [Tooling](Tooling)
 * [Screencast (outdated)](http://celeborn.inf.mit.bme.hu/~istvan/demo/20141010/penteki_demo_iqd_small.mp4)
 
 ### Developer Guide
