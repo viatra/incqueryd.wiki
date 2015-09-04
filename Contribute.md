@@ -74,6 +74,14 @@ cd scripts
 * Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`
 * Run the *Integration Test* launch config
 
+##### Remote debugging
+
+* Place breakpoints in code that will be run remotely
+* Place a breakpoint after actor system creation in integration test
+* Debug integration test
+* When execution stopped at it, start the remote debug launch configs
+* Resume execution
+
 #### Command line
 
 * Run `scripts/build-and-test.sh`
