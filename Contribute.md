@@ -73,6 +73,7 @@ cd scripts
 * Run `scripts/build.sh`
 * Run `hu.bme.mit.incqueryd.runtime/scripts/start.sh`
 * Run the *Integration Test* launch config
+* Run `hu.bme.mit.incqueryd.runtime/scripts/stop.sh`
 
 ##### Remote debugging
 
