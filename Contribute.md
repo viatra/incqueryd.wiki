@@ -79,7 +79,7 @@ cd scripts
 * Place breakpoints in code that will be run remotely
 * Place a breakpoint after actor system creation in integration test
 * Debug integration test
-* When execution stopped at it, start the remote debug launch configs
+* When execution stopped, start the remote debug launch configs
 * Resume execution
 
 #### Command line
