@@ -1,8 +1,8 @@
 ## Install development environment
 
 ### Eclipse
-
 * Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
+  * Configure SSH with the small key icon
   * **Product**
     * **Product Name:** Eclipse for Java Developers
     * **Product Version:** Luna
