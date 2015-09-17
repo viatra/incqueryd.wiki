@@ -2,7 +2,9 @@
 
 ### Eclipse
 * Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
-  * Configure SSH with the small key icon
+  * Configure SSH
+    * [Generate & upload SSH keypair](https://help.github.com/articles/generating-ssh-keys/)
+    * Set your public key for Oomph with the small key icon
   * **Product**
     * **Product Name:** Eclipse for Java Developers
     * **Product Version:** Luna
