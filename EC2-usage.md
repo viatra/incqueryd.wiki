@@ -5,12 +5,12 @@
 
 * Launch weave 
 
-  * In case of first EC2 instance: `weave launch`
+  * In case of RM EC2 instance: `weave launch`
   * In case of all other EC2 instances: `weave launch <FIRST EC2 INSTANCE IP>`
 
 * Start main node (RM):`./start_node.sh rm [-use_ssh]`
 
-* Start worker nodes (NMs): `./start_node.sh <NODE_ID> [-user_ssh]`
+* Start worker nodes (NMs): `./start_node.sh <NODE_ID> [-use_ssh]`
 
    * _NODE_ID is a sequence from 1 to N_
 
