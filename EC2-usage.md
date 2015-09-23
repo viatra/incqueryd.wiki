@@ -15,3 +15,9 @@
    * _NODE_ID is a sequence from 1 to N_
 
 * Copy runtime to HDFS: `./copy_runtime_to_hdfs.sh`
+
+#### Security group settings
+
+* Add rules for incoming connections from all IP addresses:
+  * 6733
+  * 6734
