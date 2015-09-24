@@ -19,5 +19,6 @@
 #### Security group settings
 
 * Add rules for incoming connections from all IP addresses:
-  * 6733
-  * 6734
+  * 4store
+    * 6733
+    * 6734
