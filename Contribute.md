@@ -80,10 +80,9 @@ cd scripts
 ##### Remote debugging
 
 * Place breakpoints in code that will be run remotely
-* Place a breakpoint after actor system creation in integration test
 * Debug integration test
-* When execution stopped, start the remote debug launch configs
-* Resume execution
+* Wait until actor systems are deployed
+* Start the remote debug launch configs
 
 #### Command line
 
