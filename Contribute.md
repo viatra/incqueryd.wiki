@@ -34,7 +34,7 @@ cd incqueryd
 
 ### Prepare
 
-Install docker:
+Install docker (at least 1.5):
 
 ```bash
 sudo apt-get install docker.io
