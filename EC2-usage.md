@@ -1,5 +1,6 @@
 ### Setup IncQuery-D cluster on AWS
 
+* SSH with tunnel
 * Switch to root: 
 `sudo -i`
 
@@ -18,3 +19,4 @@
 
 #### Security group settings
 
+Open all ports
