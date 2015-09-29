@@ -1,5 +1,6 @@
 ### Setup IncQuery-D cluster on AWS
 
+* Edit the security group of the instances to enable all incoming connections
 * SSH with tunnel
 * Switch to root: 
 `sudo -i`
@@ -16,7 +17,3 @@
    * _NODE_ID is a sequence from 1 to N_
 
 * Copy runtime to HDFS: `./copy_runtime_to_hdfs.sh`
-
-#### Security group settings
-
-Open all ports
