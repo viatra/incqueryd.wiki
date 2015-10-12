@@ -17,3 +17,13 @@
    * _NODE_ID is a sequence from 1 to N_
 
 * Copy runtime to HDFS: `./copy_runtime_to_hdfs.sh`
+
+#### Forward ports to client
+
+To reach cluster applications from your local machine, use ssh tunneling when connecting to EC2 instance.
+
+Example:
+
+* Hadoop (YARN and HDFS) web consoles: `ssh -i <your key> -L 8088:127.0.0.1:8088 -L 50070:127.0.0.1:50070 ubuntu@incqueryd.incquerylabs.com`
+
+
