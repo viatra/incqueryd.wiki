@@ -16,7 +16,7 @@
 
    * _NODE_ID is a sequence from 1 to N_
 
-* Copy runtime to HDFS: `./copy_runtime_to_hdfs.sh`
+* Copy runtime to HDFS: `docker exec $YARN_RM /usr/local/hadoop/copy_runtime_to_hdfs.sh`
 
 #### Forward ports to client
 
