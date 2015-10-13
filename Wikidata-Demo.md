@@ -1,4 +1,5 @@
 * Start demo: https://build.incqueryd.incquerylabs.com/jenkins/job/IncQuery-D_Demo/build?delay=0sec
+* Follow execution: https://build.incqueryd.incquerylabs.com/jenkins/job/IncQuery-D_Demo/lastBuild/console
 * Start dashboard: https://build.incqueryd.incquerylabs.com/jenkins/job/IncQuery-D_Dashboard_Start/build?delay=0sec
 * When the query started, open dashboard: https://demo.incqueryd.incquerylabs.com
 * When the data was loaded, you should see a big result set
