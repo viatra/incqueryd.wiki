@@ -1,1 +1,0 @@
-If an error occurred, view the logs by running the `/hu.bme.mit.incqueryd.runtime/scripts/view-logs/*.sh` scripts.
