@@ -1,7 +1,7 @@
 ## Install development environment
 
 ### Eclipse
-* Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer)
+* Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer) in advanced mode
   * Configure SSH
     * [Generate & upload SSH keypair](https://help.github.com/articles/generating-ssh-keys/)
     * Set your public key for Oomph with the small key icon
