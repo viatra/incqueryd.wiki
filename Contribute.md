@@ -38,7 +38,7 @@ Configure it to run without sudo (http://askubuntu.com/a/477554/42551):
 
 ```bash
 sudo gpasswd -a ${USER} docker
-sudo service docker.io restart
+sudo service docker restart
 newgrp docker
 ```
 
