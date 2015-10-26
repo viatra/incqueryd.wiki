@@ -1,6 +1,5 @@
 ## Install development environment
 
-### Eclipse
 * Download & run [Oomph Installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer) in advanced mode
   * Configure SSH
     * [Generate & upload SSH keypair](https://help.github.com/articles/generating-ssh-keys/)
@@ -18,17 +17,6 @@
 * In the newly created & launched Eclipse:
   * Wait for the setup & build to complete
   * Clean the projects with compile errors
-
-### IntelliJ IDEA
-
-* **Settings** | **Plugins** | **JetBrains plugins**: install **Scala**
-* Clone the repo:
-
-    ```bash
-git clone https://github.com/FTSRG/incqueryd.git
-cd incqueryd
-````
-* **Import Project...** | select repo root | Import project from external model: Maven
 
 ## Run the integration test
 
