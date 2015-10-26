@@ -22,25 +22,7 @@
 
 ### Prepare
 
-Install docker (at least 1.5):
-
-```bash
-sudo apt-get install docker.io
-```
-
-On Linux Mint, you also have to install some other packages (https://docs.docker.com/installation/ubuntulinux/#troubleshooting):
-
-```bash
-sudo apt-get update && sudo apt-get install cgroup-lite apparmor
-```
-
-Configure it to run without sudo (http://askubuntu.com/a/477554/42551):
-
-```bash
-sudo gpasswd -a ${USER} docker
-sudo service docker restart
-newgrp docker
-```
+Install docker as described [here](https://docs.docker.com/installation/ubuntulinux/).
 
 Install Maven 3+:
 
