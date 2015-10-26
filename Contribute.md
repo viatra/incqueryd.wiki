@@ -9,7 +9,7 @@
     * **Product Name:** Eclipse for Java Developers
     * **Product Version:** Luna
   * **Projects**
-    * Select catalog **Github.com**
+    * Select catalog **Github Projects**
     * Use the **green plus button** to **Add a project to the user project of the selected catalog** with **Resource URI** `https://raw.githubusercontent.com/FTSRG/incqueryd/master/hu.bme.mit.incqueryd.tooling/hu.bme.mit.incqueryd.setup/IncQueryD.setup`
     * Double-click project **IncQuery-D**
   * **Variables**
