@@ -57,7 +57,3 @@ cd scripts
 #### Command line
 
 * Run `scripts/build-and-test.sh`
-
-## Continuous integration
-
-Our CI server is available at: <https://build.inf.mit.bme.hu/jenkins/>
