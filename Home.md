@@ -6,7 +6,7 @@
 
 ### Developer Guide
 
-* [[Contribute]]
+* [[Getting started|Contribute]]
 * [Architecture](https://drive.google.com/file/d/0B5cQ9R1yxAD5YkxZLV9qQnVRSFU/view?usp=sharing)
 * [[EC2 usage]]
 * [[Termination protocol]]
