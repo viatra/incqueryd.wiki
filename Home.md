@@ -2,7 +2,8 @@
 
 * [[Wikidata Demo]]
 * [[Tooling]]
-* [Screencast (outdated)](http://celeborn.inf.mit.bme.hu/~istvan/demo/20141010/penteki_demo_iqd_small.mp4)
+* [Screencast (2016)](https://www.youtube.com/watch?v=VY4oTc0INTs)
+* [Screencast (2014)](http://celeborn.inf.mit.bme.hu/~istvan/demo/20141010/penteki_demo_iqd_small.mp4)
 
 ### Developer Guide
 
